@@ -2,8 +2,9 @@
 from tools.benchmark_core import TSPBenchmark
 from pathlib import Path
 
-xml_dir = Path(r'C:\Users\willi\Documents\INSA\AGILE\PLD-AGILE\fichiersXMLPickupDelivery')
-output_dir = Path(r'C:\Users\willi\Documents\INSA\AGILE\PLD-AGILE\backend\tools\benchmark_results')
+HERE = Path(__file__).resolve().parent
+xml_dir = HERE.parent / 'fichiersXMLPickupDelivery'
+output_dir = HERE / 'tools' / 'benchmark_results'
 
 print("="*70)
 print("TSP HEURISTIC QUALITY BENCHMARK")

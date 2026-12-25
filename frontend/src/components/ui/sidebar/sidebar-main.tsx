@@ -11,9 +11,7 @@ import {
 } from "@/components/ui/sheet"
 import { useSidebar } from "./sidebar-context"
 
-const SIDEBAR_WIDTH = "16rem"
 const SIDEBAR_WIDTH_MOBILE = "18rem"
-const SIDEBAR_WIDTH_ICON = "3rem"
 
 const Sidebar = React.forwardRef<
   HTMLDivElement,

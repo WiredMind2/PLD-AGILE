@@ -104,7 +104,7 @@ class TSPBenchmark:
         tsp._all_nodes = list(G.nodes())
 
         # Time the solving phase
-        start_time = time.time()
+        start_time = time.perf_counter()
         # Don't pass depot as start_node since the algorithm finds optimal ordering
         # We'll compare costs on the same set of nodes
         tour, compact_cost = tsp.solve(sample_tour)
@@ -117,7 +117,7 @@ class TSPBenchmark:
 
         # Expand tour
         tsp_full_route, tsp_expanded_cost = tsp.expand_tour_with_paths(tour, sp_graph)
-        elapsed = time.time() - start_time
+        elapsed = time.perf_counter() - start_time
 
         return elapsed, compact_cost, len(tsp_full_route), tsp_expanded_cost
 
@@ -155,7 +155,7 @@ class TSPBenchmark:
                         sp_graph[u][v] = {'cost': float("inf"), 'path': []}
 
         # Time the brute-force search
-        start_time = time.time()
+        start_time = time.perf_counter()
 
         best_cost = float("inf")
         best_tour = None
@@ -167,7 +167,7 @@ class TSPBenchmark:
                 best_cost = cost
                 best_tour = tour
 
-        elapsed = time.time() - start_time
+        elapsed = time.perf_counter() - start_time
 
         if best_tour is None:
             return None, None, None
