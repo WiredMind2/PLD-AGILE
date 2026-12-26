@@ -13,7 +13,7 @@ import {
 import { DeliveryPoint } from "@/components/ui/delivery-map-types";
 import NewDeliverySheet from "./NewDeliverySheet";
 import DeliveryListItem from "./DeliveryListItem";
-import { Delivery, Intersection, Map } from "@/types/api";
+import { Delivery, Map } from "@/types/api";
 
 interface DeliveriesPanelProps {
   stats: { deliveryRequests: number };
